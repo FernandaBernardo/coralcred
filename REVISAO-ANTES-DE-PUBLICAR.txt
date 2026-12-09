@@ -1,0 +1,6 @@
+CoralCred v44 — revisão de publicação
+- Validar política de privacidade com os fluxos reais, retenção, fornecedores, cookies e canal de direitos LGPD.
+- Confirmar endereço empresarial, instituições contratantes, autorização das marcas, remuneração e informações regulatórias obrigatórias. Não foram inventados dados ausentes.
+- Inserir avaliações autorizadas e fotos reais da equipe quando disponíveis.
+- O evento coralcred:contact_click é local; integrar a uma ferramenta de métricas somente após definir consentimento e configuração. Não há coleta externa instalada.
+- Testar atendimento e conversões reais. Nenhuma nota de conversão é garantida.

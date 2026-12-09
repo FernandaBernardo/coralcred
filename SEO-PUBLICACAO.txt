@@ -1,0 +1,9 @@
+V50 — SEO
+Domínio canônico assumido: https://coralcred.com.br/; confirme antes de publicar.
+Publicar todos os arquivos na raiz HTTPS; redirecionar www, HTTP e /index.html para a URL canônica no servidor.
+Verificar domínio no Google Search Console, enviar sitemap.xml e solicitar indexação.
+Testar Lighthouse/PageSpeed e Core Web Vitals em produção; verificar links, mobile e conversões.
+Validar conteúdo financeiro, convênios, CNPJ e política de privacidade com responsáveis.
+Não foram adicionadas avaliações fictícias, dados de endereço não confirmados, rastreadores ou promessas de aprovação.
+Dados estruturados Organization, WebSite, WebPage, Service e BreadcrumbList; não se declara banco nem se promete rich results.
+Guias novos usam URLs .html para compatibilidade com hospedagem estática.
